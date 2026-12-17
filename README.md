@@ -1,11 +1,11 @@
-# Portafolio Web — María Alejandra
+# Portafolio Web — María Alejandra Torres
 
-Portafolio personal desarrollado con React, TypeScript y Tailwind CSS para presentar servicios, habilidades técnicas y formulario de contacto.
+Portafolio personal desarrollado con React, JavaScript y CSS puro para presentar perfil técnico, servicios, proyectos reales en GitHub y formulario de contacto.
 
 ## Stack Tecnológico
 
-- **Frontend:** React 19, TypeScript, Vite 8
-- **Estilos:** Tailwind CSS v4
+- **Frontend:** React 19, JavaScript (JSX), Vite 8
+- **Estilos:** CSS puro (variables CSS, Grid, Flexbox y diseño responsive)
 
 ## Ejecución local
 
