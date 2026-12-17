@@ -6,6 +6,7 @@ Portafolio personal desarrollado con React, JavaScript y CSS puro para presentar
 
 - **Frontend:** React 19, JavaScript (JSX), Vite 8
 - **Estilos:** CSS puro (variables CSS, Grid, Flexbox y diseño responsive)
+- **Despliegue:** GitHub Actions + GitHub Pages (`.github/workflows/deploy.yml`)
 
 ## Ejecución local
 
@@ -21,3 +22,7 @@ Portafolio personal desarrollado con React, JavaScript y CSS puro para presentar
    ```bash
    npm run build
    ```
+
+## Despliegue en GitHub Pages
+
+Una vez subido a GitHub en la rama `main`, ve a **Settings → Pages → Source: GitHub Actions** y se publicará automáticamente.
