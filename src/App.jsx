@@ -95,7 +95,7 @@ const projects = [
     problem: 'Representar de forma interactiva el impacto diario de decisiones económicas y persistir el progreso.',
     approach: 'Aplicación web en Node.js conectada a PostgreSQL, con scripts de inicialización de BD y pruebas automatizadas con node --test.',
     tags: ['Node.js', 'PostgreSQL', 'JavaScript'],
-    repo: 'https://github.com/alejandratq09-cpu/costo-invisible-web',
+    repo: 'https://github.com/alejandratq09/costo-invisible-web',
   },
   {
     label: 'FULL STACK · EXPRESS · POSTGRESQL · DOCKER',
@@ -103,7 +103,7 @@ const projects = [
     problem: 'Emprendedores colombianos necesitan calcular costos CIF/DIAN y solicitar asesoría para importar desde China.',
     approach: 'API REST en Express con consultas parametrizadas a PostgreSQL, pruebas con node:test, Docker Compose y calculadora aduanera.',
     tags: ['Node.js', 'Express', 'PostgreSQL', 'Docker'],
-    repo: 'https://github.com/alejandratq09-cpu/importa-facil-colombia',
+    repo: 'https://github.com/alejandratq09/importa-facil-colombia',
   },
   {
     label: 'PYTHON · STREAMLIT · POSTGRESQL · DOCKER',
@@ -111,7 +111,7 @@ const projects = [
     problem: 'Gestionar productos, precios y existencias desde una interfaz web rápida sin complejidad innecesaria.',
     approach: 'Aplicación en Python con Streamlit conectada a PostgreSQL mediante psycopg2, pruebas unitarias con unittest y Docker Compose.',
     tags: ['Python', 'Streamlit', 'PostgreSQL', 'Docker'],
-    repo: 'https://github.com/alejandratq09-cpu/crud-inventario',
+    repo: 'https://github.com/alejandratq09/crud-inventario',
   },
   {
     label: 'REACT · VITE · CSS',
@@ -119,7 +119,7 @@ const projects = [
     problem: 'Presentar y filtrar tarjetas visuales de forma dinámica y ordenada en el navegador.',
     approach: 'Interfaz modular construida con componentes reutilizables en React, filtros en tiempo real y estilos CSS.',
     tags: ['React', 'JavaScript', 'CSS', 'Vite'],
-    repo: 'https://github.com/alejandratq09-cpu/galeria-web',
+    repo: 'https://github.com/alejandratq09/galeria-web',
   },
 ]
 
