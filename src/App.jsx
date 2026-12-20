@@ -96,6 +96,7 @@ const projects = [
     approach: 'Aplicación web en Node.js conectada a PostgreSQL, con scripts de inicialización de BD y pruebas automatizadas con node --test.',
     tags: ['Node.js', 'PostgreSQL', 'JavaScript'],
     repo: 'https://github.com/alejandratq09/costo-invisible-web',
+    demo: 'https://costo-invisible-web.onrender.com',
   },
   {
     label: 'FULL STACK · EXPRESS · POSTGRESQL · DOCKER',
@@ -114,11 +115,11 @@ const projects = [
     repo: 'https://github.com/alejandratq09/crud-inventario',
   },
   {
-    label: 'REACT · VITE · CSS',
+    label: 'REACT · API REST · CSS',
     title: 'Galería Web Interactiva',
-    problem: 'Presentar y filtrar tarjetas visuales de forma dinámica y ordenada en el navegador.',
-    approach: 'Interfaz modular construida con componentes reutilizables en React, filtros en tiempo real y estilos CSS.',
-    tags: ['React', 'JavaScript', 'CSS', 'Vite'],
+    problem: 'Consumir una API pública de imágenes y permitir filtrar razas dinámicamente con buen manejo de carga y errores.',
+    approach: 'Aplicación en React + Vite conectada a Dog CEO API mediante fetch y async/await, con filtro por razas y paginación sin duplicados.',
+    tags: ['React', 'JavaScript', 'CSS', 'API REST'],
     repo: 'https://github.com/alejandratq09/galeria-web',
   },
 ]
@@ -154,10 +155,10 @@ function App() {
       <main>
         <section className="hero container" id="inicio">
           <div className="hero-copy">
-            <div className="hero-overline"><span className="eyebrow"><span className="status-dot" />DESARROLLADORA BACKEND</span><span className="overline-code">01 / PORTFOLIO</span></div>
+            <div className="hero-overline"><span className="eyebrow"><span className="status-dot" />WEB DEVELOPER</span><span className="overline-code">01 / PORTFOLIO</span></div>
             <h1><span className="title-line">Construyo sistemas</span><span className="title-line title-outline">que sostienen ideas</span><span className="title-line title-gradient">inteligentes.</span></h1>
-            <p>Desarrollo soluciones web y servicios backend con tecnologías como Node.js, Python, React y PostgreSQL. Me interesa crear aplicaciones útiles, claras y mantenibles.</p>
-            <div className="hero-tags"><span>BACKEND</span><span>WEB</span><span>POSTGRESQL</span></div>
+            <p>Desarrollo aplicaciones web y servicios backend con tecnologías como Node.js, Python, React y PostgreSQL. Me interesa crear productos útiles, claros y mantenibles.</p>
+            <div className="hero-tags"><span>WEB</span><span>BACKEND</span><span>POSTGRESQL</span></div>
             <div className="hero-actions"><ButtonLink href="#contacto">Hablemos de tu proyecto</ButtonLink><ButtonLink href="#proyectos" secondary>Ver proyectos</ButtonLink></div>
             <div className="availability"><span className="status-dot" />Disponible para nuevos proyectos <a href="https://wa.me/573022453372?text=Hola%20Maria%20Alejandra%2C%20vi%20tu%20portafolio" target="_blank" rel="noreferrer">Contactar ahora</a></div>
           </div>
@@ -225,6 +226,7 @@ function App() {
                   <div className="project-bottom">
                     <div>{item.tags.map(tag => <span className="tag" key={tag}>{tag}</span>)}</div>
                     <div style={{ display: 'flex', gap: '18px', alignItems: 'center', flexWrap: 'wrap' }}>
+                      {item.demo && <a href={item.demo} target="_blank" rel="noreferrer">Ver demo en vivo <Icon name="arrow" /></a>}
                       <a href={item.repo} target="_blank" rel="noreferrer">Ver código en GitHub <Icon name="arrow" /></a>
                       <button onClick={() => askAboutProject(item.title)}>Consultar proyecto <Icon name="arrow" /></button>
                     </div>
@@ -260,6 +262,7 @@ function App() {
               <h2>¿Tienes un producto o una idea en mente?</h2>
               <p>Cuéntame qué quieres construir y exploramos juntos el siguiente paso.</p>
               <div className="contact-methods">
+                <a href="https://github.com/alejandratq09" target="_blank" rel="noreferrer"><span><Icon name="terminal" /></span><div><small>GITHUB</small><strong>github.com/alejandratq09</strong></div></a>
                 <a href="mailto:alejandratq09@gmail.com"><span><Icon name="mail" /></span><div><small>EMAIL</small><strong>alejandratq09@gmail.com</strong></div></a>
                 <a href="https://wa.me/573022453372?text=Hola%20Maria%20Alejandra%2C%20vi%20tu%20portafolio" target="_blank" rel="noreferrer"><span><Icon name="phone" /></span><div><small>WHATSAPP</small><strong>+57 302 245 3372</strong></div></a>
               </div>
@@ -271,8 +274,8 @@ function App() {
       <a className="floating-contact" href="https://wa.me/573022453372?text=Hola%20Maria%20Alejandra%2C%20vi%20tu%20portafolio" target="_blank" rel="noreferrer" aria-label="Contactar por WhatsApp"><Icon name="phone" /><span>Hablemos</span></a>
       <footer>
         <div className="container footer-inner">
-          <div><a className="brand" href="#inicio"><span>{'{ }'}</span>Maria Alejandra Torres</a><p>Desarrolladora backend y web</p></div>
-          <div className="footer-meta"><div><a href="mailto:alejandratq09@gmail.com">Correo</a><a href="tel:+573022453372">Teléfono</a><a href="#inicio">Volver arriba</a></div><small>2026 · Construido con intención.</small></div>
+          <div><a className="brand" href="#inicio"><span>{'{ }'}</span>Maria Alejandra Torres</a><p>Web Developer · Node.js, Python, React y PostgreSQL</p></div>
+          <div className="footer-meta"><div><a href="https://github.com/alejandratq09" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:alejandratq09@gmail.com">Correo</a><a href="tel:+573022453372">Teléfono</a><a href="#inicio">Volver arriba</a></div><small>2026 · Construido con intención.</small></div>
         </div>
       </footer>
     </div>
